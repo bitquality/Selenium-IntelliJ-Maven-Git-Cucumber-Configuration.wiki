@@ -23,6 +23,12 @@
 
 1. Install Git from link: https://git-scm.com/download/win 
 
+   Verify git installation:
+   
+   Open IntelliJ IDE -> File -> New -> Project From Version Control ->  Git -> enter git repository url as 
+   https://github.com/Project-Quantum/Quantum-Starter-Kit  , enter directory name as any name you want and click clone.
+
+
 2. Leave the default values or selection.
 
 3. Open IntelliJ IDE -> File -> Settings -> Git -> make sure Git.exe is pointing to the installation folder of git. To validate Git installation click on Test button, if success then Git is integrated to IntelliJ successfully. If not uninstall Git , do a fresh installation and test again.
