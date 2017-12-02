@@ -2,14 +2,16 @@
 
 **Maven Setup in Windows**:
 
-1. Download maven setupfrom link: http://apache.forsale.plus/maven/maven-3/3.5.2/binaries/apache-maven-3.5.2-bin.zip 
-2. Unzip apache-maven-3.5.2-bin.zip and copy the path.e.g. C:\Program Files\Apache\apache-maven-3.5.2-bin
-3. Update System Environment Variables to below.
+1. Ensure JAVA_HOME environment variable is set and points to your JDK installation  e.g. C:\Program Files\Java\jdk1.7.0_51
 
-M2_HOME  : C:\Program Files\Apache\maven
-MAVEN_HOME :C:\Program Files\Apache\maven
- 
- 
+2. Download maven setup from link: http://apache.forsale.plus/maven/maven-3/3.5.2/binaries/apache-maven-3.5.2-bin.zip 
 
+3. Extract apache-maven-3.5.2-bin.zip in any directory and copy the path.e.g. C:\Program Files\Apache\apache-maven-3.5.2-bin
 
+4. Update System Environment Variables to below.
 
+M2_HOME  : C:\Program Files\Apache\apache-maven-3.5.2-bin
+
+MAVEN_HOME :C:\Program Files\Apache\apache-maven-3.5.2-bin
+
+5. Add or update PATH variable in the user variables with the value C:\Program Files\apache-maven-3.5.2\bin
