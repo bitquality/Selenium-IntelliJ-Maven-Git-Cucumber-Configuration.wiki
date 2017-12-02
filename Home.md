@@ -32,7 +32,47 @@
 
 1. Install Git from link: https://git-scm.com/download/win 
 
-2. Open IntelliJ IDE -> File -> Settings -> Proxy -> Select AutoDetect Proxy Settings ,click on Check Connection button ,enter any website url e.g. http://www.bing.com and click Ok.
+2. Try one of the below three options
+
+Option 1:
+
+Open IntelliJ IDE -> File -> Settings -> Proxy -> Select AutoDetect Proxy Settings ,click on Check Connection button ,enter any website url e.g. http://www.bing.com and click Ok.
+
 If you receive success message then your IntelliJ can connect to Internet for downloading maven libraries.
+
+Option 2 : 
+
+please select "Automatic Proxy configuration URL"
+
+Option 3 : 
+
+please add below proxy information to your m2 directory "C:\Users\<username>\.m2"
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
+		  
+		   <proxies>
+    <!-- proxy
+     | Specification for one proxy, to be used in connecting to the network.
+     |
+	  -->
+    <proxy>
+      <id>gatway</id>
+      <active>true</active>
+      <protocol>http</protocol>
+	  <!--
+      <username>proxyuser</username>
+      <password>proxypass</password>
+	    -->
+      <host>hostname</host>
+      <port>8000</port>
+      <nonProxyHosts>>*.bns</nonProxyHosts>
+    </proxy>
+   
+  </proxies>
+
 
 
