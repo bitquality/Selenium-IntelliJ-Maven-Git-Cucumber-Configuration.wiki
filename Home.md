@@ -46,7 +46,7 @@ please select "Automatic Proxy configuration URL"
 
 Option 3 : 
 
-please add below proxy information to your m2 directory "C:\Users\<username>\.m2"
+please add below proxy information to settings.xml file in your m2 directory "C:\Users\<username>\.m2"
 
 
 <?xml version="1.0" encoding="UTF-8"?>
