@@ -26,3 +26,13 @@
 2. Leave the default values or selection.
 
 3. Open IntelliJ IDE -> File -> Settings -> Git -> make sure Git.exe is pointing to the installation folder of git. To validate Git installation click on Test button, if success then Git is integrated to IntelliJ successfully. If not uninstall Git , do a fresh installation and test again.
+
+
+**Validate IntelliJ Proxy issue**:
+
+1. Install Git from link: https://git-scm.com/download/win 
+
+2. Open IntelliJ IDE -> File -> Settings -> Proxy -> Select AutoDetect Proxy Settings ,click on Check Connection button ,enter any website url e.g. http://www.bing.com and click Ok.
+If you receive success message then your IntelliJ can connect to Internet for downloading maven libraries.
+
+
