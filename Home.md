@@ -10,8 +10,8 @@
 
 4. Update System Environment Variables to below.
 
-M2_HOME  : C:\Program Files\Apache\apache-maven-3.5.2-bin
+  M2_HOME  : C:\Program Files\Apache\apache-maven-3.5.2-bin
 
-MAVEN_HOME :C:\Program Files\Apache\apache-maven-3.5.2-bin
+  MAVEN_HOME :C:\Program Files\Apache\apache-maven-3.5.2-bin
 
 5. Add or update PATH variable in the user variables with the value C:\Program Files\apache-maven-3.5.2\bin
