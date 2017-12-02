@@ -17,3 +17,8 @@
 5. Add or update PATH variable in the user variables with the value C:\Program Files\apache-maven-3.5.2\bin
 
 6. Launch CommandPrompt or Terminal window and type "mvn".If the command is recognized then setup is successfull.
+
+
+**Git Setup in Windows**:
+
+1. Install Git from link: https://git-scm.com/download/win 
