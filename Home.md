@@ -22,3 +22,7 @@
 **Git Setup in Windows**:
 
 1. Install Git from link: https://git-scm.com/download/win 
+
+2. Leave the default values or selection.
+
+3. Open IntelliJ IDE -> File -> Settings -> Git -> make sure Git.exe is pointing to the installation folder of git. To validate Git installation click on Test button, if success then Git is integrated to IntelliJ successfully. If not uninstall Git , do a fresh installation and test again.
